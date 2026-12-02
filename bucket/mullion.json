@@ -1,12 +1,12 @@
 {
-    "version": "2.6.0",
+    "version": "2.7.0",
     "description": "PHP version manager & local dev server (Caddy, MySQL, .test domains, HTTPS)",
     "homepage": "https://github.com/anabiiil/mullion",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/anabiiil/mullion/releases/download/v2.6.0/mullion-v2.6.0-windows-amd64.zip",
-            "hash": "e89a77ae61377b446f67c5522cc003f917a719cbf31ab16be7eeda5ba332378a"
+            "url": "https://github.com/anabiiil/mullion/releases/download/v2.7.0/mullion-v2.7.0-windows-amd64.zip",
+            "hash": "630b42649a8dc0afd811c5111fbc04ee6d563f027cf4b33618d7242eb49448a6"
         }
     },
     "bin": "mullion.exe",
